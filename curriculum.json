@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "repository": "ai-engineering-roadmap",
+  "edition": "0.1.0",
+  "hours_are": "Planning estimates, not measured completion times or guaranteed outcomes",
+  "lessons": [
+    {
+      "id": "01",
+      "title": "Python and reliable data",
+      "hours": 8,
+      "requires": [],
+      "repository": "python-for-ai-engineers",
+      "outcome": "Validate records, preserve batches, split without overlap, fit preprocessing on training data and reconcile joins.",
+      "lecture": "stages/01-python-and-reliable-data.md"
+    },
+    {
+      "id": "02",
+      "title": "Mathematics through small experiments",
+      "hours": 8,
+      "requires": [
+        "01"
+      ],
+      "repository": "machine-learning-labs",
+      "outcome": "Calculate a loss by hand, derive a gradient and compare it with a finite-difference check.",
+      "lecture": "stages/02-mathematics-through-small-experiments.md"
+    },
+    {
+      "id": "03",
+      "title": "Machine learning and evaluation",
+      "hours": 10,
+      "requires": [
+        "02"
+      ],
+      "repository": "machine-learning-labs",
+      "outcome": "Fit a baseline model, explain nearest-neighbor assumptions and report confusion counts alongside scores.",
+      "lecture": "stages/03-machine-learning-and-evaluation.md"
+    },
+    {
+      "id": "04",
+      "title": "LLM application components",
+      "hours": 10,
+      "requires": [
+        "01",
+        "03"
+      ],
+      "repository": "llm-engineering-labs",
+      "outcome": "Build a lexical retrieval baseline, fuse rankings, enforce a context budget and distinguish citation IDs from support.",
+      "lecture": "stages/04-llm-application-components.md"
+    },
+    {
+      "id": "05",
+      "title": "Inference systems and measurement",
+      "hours": 10,
+      "requires": [
+        "02",
+        "04"
+      ],
+      "repository": "inference-engineering-labs",
+      "outcome": "Estimate dense KV payload, calculate serving metrics, pack work, inspect quantization error and trace LRU behavior.",
+      "lecture": "stages/05-inference-systems-and-measurement.md"
+    },
+    {
+      "id": "06",
+      "title": "Engineering judgment",
+      "hours": 8,
+      "requires": [
+        "03",
+        "05"
+      ],
+      "repository": "ai-engineering-interviews",
+      "outcome": "Make a capacity estimate, derive cache break-even, compare distributions and inspect paired regressions.",
+      "lecture": "stages/06-engineering-judgment.md"
+    },
+    {
+      "id": "07",
+      "title": "Build a portfolio artifact",
+      "hours": 16,
+      "requires": [
+        "04",
+        "05",
+        "06"
+      ],
+      "repository": null,
+      "outcome": "Implement one bounded project with synthetic fixtures, a clear contract, reproducible evidence and limitations.",
+      "lecture": "stages/07-build-a-portfolio-artifact.md"
+    },
+    {
+      "id": "08",
+      "title": "Explain and review your work",
+      "hours": 8,
+      "requires": [
+        "07"
+      ],
+      "repository": "ai-engineering-interviews",
+      "outcome": "Defend decisions, invite a peer counterexample, publish a reproducible report and choose the next correction.",
+      "lecture": "stages/08-explain-and-review-your-work.md"
+    }
+  ]
+}
