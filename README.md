@@ -23,6 +23,9 @@ The planner allocates the shipped 78 estimated hours across your weekly budget, 
 
 ## Learning path
 
+![Learning path: foundations, then build, then review](assets/learning-path.svg)
+
+
 | Stage | Study guide | Evidence of understanding | Estimate |
 |---|---|---|---|
 | 01 | [Python and reliable data](stages/01-python-and-reliable-data.md) | Validate records, preserve batches, split without overlap, fit preprocessing on training data and reconcile joins. | 8h |
@@ -33,6 +36,14 @@ The planner allocates the shipped 78 estimated hours across your weekly budget, 
 | 06 | [Engineering judgment](stages/06-engineering-judgment.md) | Make a capacity estimate, derive cache break-even, compare distributions and inspect paired regressions. | 8h |
 | 07 | [Build a portfolio artifact](stages/07-build-a-portfolio-artifact.md) | Implement one bounded project with synthetic fixtures, a clear contract, reproducible evidence and limitations. | 16h |
 | 08 | [Explain and review your work](stages/08-explain-and-review-your-work.md) | Defend decisions, invite a peer counterexample, publish a reproducible report and choose the next correction. | 8h |
+
+## Explore these ideas on InferenceAI
+
+These related pages extend the local material; the website exercises can have different inputs and test contracts.
+
+- [Find a starting point](https://theinferenceai.tech/learning-paths)
+- [Practice coding](https://theinferenceai.tech/problems)
+- [Build a project](https://theinferenceai.tech/projects)
 
 ## Public learning repositories
 
